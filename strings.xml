@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Kullan Vibe v2</string>
+    <string name="accessibility_service_description">Records one-finger taps you make while recording and replays them on your request. Gestures are processed locally on this device.</string>
+</resources>
